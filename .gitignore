@@ -1,0 +1,5 @@
+watcher.log
+config.local.json
+*.tmp
+__pycache__/
+.DS_Store

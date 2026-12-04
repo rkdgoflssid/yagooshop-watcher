@@ -1,0 +1,340 @@
+{
+  "cate_cd": "028",
+  "updated_at": "2026-12-04 14:07:50",
+  "current_count": 37,
+  "known_goods": {
+    "1000001323": {
+      "goods_no": "1000001323",
+      "name": "프로스펙스 체인지업 TF 인조잔디화 인조잔디 야구화 화이트/블루",
+      "brand": "[신발]",
+      "price": "39,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000001323",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000019716": {
+      "goods_no": "1000019716",
+      "name": "오늘의 사사구!",
+      "brand": "",
+      "price": "0원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000019716",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000019694": {
+      "goods_no": "1000019694",
+      "name": "오늘의 좌중간 펜스!",
+      "brand": "",
+      "price": "0원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000019694",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000003039": {
+      "goods_no": "1000003039",
+      "name": "뉴발란스 징 스파이크 일체형 야구화 블루 L3000 TB4",
+      "brand": "[뉴발란스]",
+      "price": "39,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000003039",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000000336": {
+      "goods_no": "1000000336",
+      "name": "강스 스튜디오 잭팟2 징 스파이크 일체형 야구화 화이트/블랙 KDM-JP03",
+      "brand": "[강스스튜디오]",
+      "price": "59,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000000336",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000000337": {
+      "goods_no": "1000000337",
+      "name": "강스 스튜디오 잭팟2 징 스파이크 일체형 야구화 화이트/골드 KDM-JP02",
+      "brand": "[강스스튜디오]",
+      "price": "59,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000000337",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000000338": {
+      "goods_no": "1000000338",
+      "name": "강스 스튜디오 잭팟2 징 스파이크 일체형 야구화 블랙/골드 KDM-JP01",
+      "brand": "[강스스튜디오]",
+      "price": "59,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000000338",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000000368": {
+      "goods_no": "1000000368",
+      "name": "프로스펙스 엘리트 야구 인조잔디화 인조잔디 야구화 화이트/레드",
+      "brand": "[신발]",
+      "price": "48,900원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000000368",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000001298": {
+      "goods_no": "1000001298",
+      "name": "포켓 손난로 동계 방한 핫팩 국내산",
+      "brand": "",
+      "price": "3,800원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000001298",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000019637": {
+      "goods_no": "1000019637",
+      "name": "원에이티 프리미엄 양피 배팅장갑 야구 타자장갑 화이트",
+      "brand": "[원에이티]",
+      "price": "19,500원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000019637",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000002996": {
+      "goods_no": "1000002996",
+      "name": "윌슨 드마리니 VOODOO XL 야구 백팩 개인 장비 가방 백 블랙 WB5710801",
+      "brand": "[가방]",
+      "price": "39,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000002996",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000003209": {
+      "goods_no": "1000003209",
+      "name": "제트 야구 언더셔츠 언더티 기모 스판 상의 네이비 BOK-500WN",
+      "brand": "[제트]",
+      "price": "25,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000003209",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000003327": {
+      "goods_no": "1000003327",
+      "name": "뉴발란스 징 스파이크 일체형 야구화 레드 L4040 TR5",
+      "brand": "[뉴발란스]",
+      "price": "25,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000003327",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008455": {
+      "goods_no": "1000008455",
+      "name": "데상트 야구 긴팔 바람막이 화이트 SO111WWB21",
+      "brand": "[데상트]",
+      "price": "15,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008455",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000001146": {
+      "goods_no": "1000001146",
+      "name": "BMC 프로 야구 슬라이딩 미트 주루 장갑 블랙/네이비 PRO25",
+      "brand": "[BMC]",
+      "price": "20,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000001146",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000002166": {
+      "goods_no": "1000002166",
+      "name": "뉴발란스 징 스파이크 일체형 야구화 레드 L3000 TR5",
+      "brand": "[뉴발란스]",
+      "price": "45,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000002166",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000013454": {
+      "goods_no": "1000013454",
+      "name": "뉴발란스 트레이닝 후드티 베이직 상의 그레이 NBD4EB1122",
+      "brand": "[뉴발란스]",
+      "price": "39,800원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000013454",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008181": {
+      "goods_no": "1000008181",
+      "name": "데상트 베이스볼 트레이닝 상의 츄리닝 집업 운동 스포츠 일상 그레이 SM221ZFT41",
+      "brand": "[데상트]",
+      "price": "29,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008181",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008186": {
+      "goods_no": "1000008186",
+      "name": "데상트 베이스볼 트레이닝 하의 츄리닝 바지 스포츠 일상 그레이 SM221ZFP41",
+      "brand": "[데상트]",
+      "price": "29,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008186",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000011582": {
+      "goods_no": "1000011582",
+      "name": "데상트 야구 배팅 장갑 천연양피 블랙 SO123WGL20",
+      "brand": "[데상트]",
+      "price": "25,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000011582",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000002002": {
+      "goods_no": "1000002002",
+      "name": "이보쉴드 야구 배팅 장갑 SRZ-1 블랙 WB5712001",
+      "brand": "[장갑]",
+      "price": "19,500원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000002002",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000003207": {
+      "goods_no": "1000003207",
+      "name": "어썸스타 야구 언더셔츠 기모 코르드히트 롱 폴라 네이비",
+      "brand": "[어썸스타]",
+      "price": "36,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000003207",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000002080": {
+      "goods_no": "1000002080",
+      "name": "BMC 프로 야구 슬라이딩 미트 주루 장갑",
+      "brand": "[BMC]",
+      "price": "9,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000002080",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000007556": {
+      "goods_no": "1000007556",
+      "name": "데상트 최고등급 개인 장비가방 라운드 보스턴백 올블랙 SO123WBG35",
+      "brand": "[데상트]",
+      "price": "59,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000007556",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008268": {
+      "goods_no": "1000008268",
+      "name": "데상트 오버핏 바람막이 조거팬츠 블랙 SO121ZWP36",
+      "brand": "[데상트]",
+      "price": "29,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008268",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000005127": {
+      "goods_no": "1000005127",
+      "name": "루이빌슬러거 프로페셔널 펑고배트 메이플 우드 블랙/골드 WBL270901036 G160",
+      "brand": "[루이빌슬러거]",
+      "price": "59,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000005127",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008197": {
+      "goods_no": "1000008197",
+      "name": "데상트 베이스볼 트레이닝 반바지 그레이 SN221ZHP51",
+      "brand": "[데상트]",
+      "price": "12,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008197",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008773": {
+      "goods_no": "1000008773",
+      "name": "모리모토 야구 스프링 캠프용 유소년 기모 언더셔츠 네이비",
+      "brand": "[유소년]",
+      "price": "19,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008773",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008119": {
+      "goods_no": "1000008119",
+      "name": "데상트 베이스볼 긴팔 언더 티셔츠 블랙/퍼플로고 SM321ZTL81 BKPP",
+      "brand": "[데상트]",
+      "price": "19,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008119",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008290": {
+      "goods_no": "1000008290",
+      "name": "모리모토 야구 월드시리즈 시그니쳐 고급양피 배팅장갑 타자 장갑 화이트/스칼렛",
+      "brand": "[장갑]",
+      "price": "19,800원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008290",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000014874": {
+      "goods_no": "1000014874",
+      "name": "모리모토 스윙 트레이닝 경식용 알로이 배트 33인치 그린",
+      "brand": "[배트]",
+      "price": "39,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000014874",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000014875": {
+      "goods_no": "1000014875",
+      "name": "모리모토 스윙 트레이닝 경식용 알로이 배트 33인치 옐로우",
+      "brand": "[배트]",
+      "price": "39,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000014875",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000003220": {
+      "goods_no": "1000003220",
+      "name": "스톰 야구 풀오버 반집업 고급형 네이비",
+      "brand": "[스톰]",
+      "price": "19,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000003220",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000009152": {
+      "goods_no": "1000009152",
+      "name": "데상트 베이스볼 긴팔 야구 바람막이 레드 S9321ZTL81",
+      "brand": "[데상트]",
+      "price": "15,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000009152",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008446": {
+      "goods_no": "1000008446",
+      "name": "데상트 야구 긴팔 바람막이 레드/화이트 SO311WWH91",
+      "brand": "[데상트]",
+      "price": "29,800원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008446",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008441": {
+      "goods_no": "1000008441",
+      "name": "데상트 남성용 야구 긴팔 바람막이 네이비 SO311WWH81",
+      "brand": "[데상트]",
+      "price": "29,800원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008441",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    },
+    "1000008379": {
+      "goods_no": "1000008379",
+      "name": "데상트 야구 긴팔 언더셔츠 하프넥 블랙 SO121ZCO32",
+      "brand": "[데상트]",
+      "price": "18,000원",
+      "url": "https://www.yagooshop.com/goods/goods_view.php?goodsNo=1000008379",
+      "first_seen": "2026-12-04 13:37:39",
+      "last_seen": "2026-12-04 14:07:50"
+    }
+  }
+}
