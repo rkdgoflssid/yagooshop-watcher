@@ -1,0 +1,51 @@
+name: Yagooshop New Goods Watcher
+
+on:
+  schedule:
+    # GitHub Actions 최소 주기(5분)마다 실행되며, 1회 실행 동안 1분 간격으로 4번 확인합니다.
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      test_notify:
+        description: "핸드폰으로 연동 테스트 푸시 알림 보내기"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: yagooshop-watcher
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TZ: Asia/Seoul
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+
+      - name: 테스트 알림 발송 (수동 선택 시)
+        if: ${{ inputs.test_notify == true }}
+        run: python3 watcher.py --cloud --test-notify
+
+      - name: 야중사 신상품 감시 (1분 간격 4회 체크)
+        if: ${{ inputs.test_notify != true }}
+        run: python3 watcher.py --cloud --checks 4 --interval 60
+
+      - name: 신상품 발견 시 state.json 자동 업데이트 커밋
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "chore: update seen goods state"
+            git pull --rebase origin main || true
+            git push
+          fi
